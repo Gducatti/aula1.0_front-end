@@ -1,0 +1,48 @@
+/*  */
+*{
+    /* margin:10 px 20px; -10px (esquerda/direita) 20px -(no topo/baixo) */
+    margin:0;   /*remove os espaços internos*/
+    padding:0; 
+    box-sizing:border-box;  
+}
+body{
+    background:transparent;
+}
+#container{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    padding:10px;
+}
+#conteudo-principal{
+    display:flex;
+    flex-direction:row;/*Deixa um ao lado do outro*/
+    gap:15px;
+    widht:100%;
+}
+header{
+    background:goldenrod;
+    text-align:center;
+    padding:20px;
+}
+.conteudo{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:100px
+}
+.conteudo article{
+    display:flex;
+    flex-direction:colunm;
+}
+
+aside{
+    flex:1;/*Faz com que o aside ocupe menos espaço*/
+    background:lightblue;
+    padding:20px;
+}
+footer{
+    background:red;
+    padding:40px;
+    text-align:center;
+}
